@@ -755,12 +755,13 @@ VALUES ↓
 PRICING ↓
 
 */
-#plan {
+.plans {
   display: flex;
   position: relative;
   flex-direction: row;
   width: 100% auto;
-  justify-content: space-between;
+  justify-content: space-around;
+  padding: 64px;
 }
 #pricing .row {
   display: flex;
@@ -769,6 +770,22 @@ PRICING ↓
 }
 #pricing .section__tag {
   font-size: 18px;
+}
+.plan {
+  position: relative;
+  /* margin-top: 4rem; */
+
+
+}
+.plan:nt-child(1)
+.plan__stripe, 
+.plan:nt-child(1) .plan__button {
+  color: #f7fafc;
+  background-color: linear-gradient(
+    115deg,
+    rgb(56, 178, 172) 0%,
+    rgb(129, 230, 217) 100%
+  );
 }
 /* 
 
