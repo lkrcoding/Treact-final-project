@@ -755,15 +755,20 @@ VALUES ↓
 PRICING ↓
 
 */
-
+#plan {
+  display: flex;
+  position: relative;
+  flex-direction: row;
+  width: 100% auto;
+  justify-content: space-between;
+}
 #pricing .row {
   display: flex;
   flex-direction: column;
   align-items: center;
 }
 #pricing .section__tag {
-font-size: 18px;
-
+  font-size: 18px;
 }
 /* 
 
